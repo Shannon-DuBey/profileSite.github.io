@@ -1,2 +1,5 @@
 .DS_Store
 node_modules/
+
+# Private local notes (tokens). Never commit.
+*.local.md
