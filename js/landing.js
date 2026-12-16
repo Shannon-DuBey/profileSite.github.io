@@ -1,0 +1,45 @@
+// Landing page: disable buttons for versions that aren't built yet.
+// A version counts as ready when its folder serves an HTML page (HTTP 200, text/html).
+// To hide a version that exists but isn't finished, add data-ready="false" to its button.
+document.addEventListener('DOMContentLoaded', async () => {
+  // Text and links come from the shared /data/site.json
+  try {
+    const d = await (await fetch('data/site.json')).json();
+    const t = d.landing;
+    document.title = t.titlePrefix + d.profile.name;
+    document.querySelector('meta[name="description"]').setAttribute('content', t.description);
+    document.querySelector('.landing h1').textContent = t.headline;
+    document.querySelector('.landing__lede').textContent = t.lede;
+    const nav = document.querySelector('.landing__links');
+    nav.setAttribute('aria-label', t.navLabel);
+    t.links.forEach(l => {
+      const a = document.createElement('a');
+      a.className = 'btn'; a.href = l.href; a.textContent = l.label;
+      nav.append(a);
+    });
+  } catch (e) {
+    document.querySelector('.landing__lede').textContent = 'Could not load site content. Serve this folder over HTTP (e.g. python3 -m http.server).';
+    return;
+  }
+  const disable = (btn, reason) => {
+    btn.dataset.href = btn.getAttribute('href');
+    btn.removeAttribute('href');           // an <a> without href can't be followed or focused
+    btn.setAttribute('aria-disabled', 'true');
+    btn.classList.add('btn--disabled');
+    btn.title = reason;
+  };
+
+  const isReady = async url => {
+    try {
+      const res = await fetch(url, { method: 'HEAD', cache: 'no-store' });
+      return res.ok && (res.headers.get('content-type') || '').includes('text/html');
+    } catch {
+      return false;                          // network error, or opened via file://
+    }
+  };
+
+  document.querySelectorAll('.landing__links a[href]').forEach(async btn => {
+    if (btn.dataset.ready === 'false') return disable(btn, 'Not ready yet');
+    if (!(await isReady(btn.getAttribute('href')))) disable(btn, 'Not built yet');
+  });
+});

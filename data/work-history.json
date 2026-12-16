@@ -1,0 +1,54 @@
+{
+  "jobs": [
+    {
+      "id": "job-ntt-data-manager", "company": "NTT Data (formerly Nexient)", "title": "Digital Engineering Mgmt. Senior Manager", "index": "Senior Manager · 2025",
+      "when": "Sep 2025 – present", "where": "Remote",
+      "lede": "Manage a team of software engineers and lead React Native delivery for a major West Coast energy client, while staying hands-on.",
+      "points": [
+        ["Manage ", "three developers", " on a project that grew from one developer to three, and helped win an expanded engagement through a successful client pitch."],
+        ["Lead ", "React Native development", " for a major West Coast energy client, continuing an engagement that began in 2022."],
+        ["Own ", "mobile architecture and delivery roadmaps", " across multiple production apps serving thousands of monthly active users."],
+        ["Partner with Product and Design to deliver ", "6–8 major releases", " a year while balancing technical debt against roadmap priorities."],
+        ["Manage ", "platform upgrades, app store requirements and screen reader accessibility", " compliance."],
+        ["Run monthly one-on-ones, twice-yearly performance reviews and team meetings, and ", "mentor", " junior and mid-level developers on testing, state management and engineering practices."],
+        ["Improved key screen load times by ", "25%", " through list-rendering, memoization and native interaction optimizations."],
+        ["Took a brownfield codebase from ", "zero working unit tests to 94% line coverage", " in just over a year, using Jest and React Native Testing Library."]
+      ],
+      "tags": ["React Native", "TypeScript", "Jest", "React Native Testing Library", "Accessibility", "Engineering Management"]
+    },
+    {
+      "id": "job-ntt-data-lead", "company": "NTT Data (formerly Nexient)", "title": "Lead Engineer, Digital Engineering", "index": "Lead Engineer · 2016–2025",
+      "when": "Sep 2016 – Sep 2025", "where": "Remote",
+      "lede": "Led technical execution and mentored developers across web and mobile projects for multiple clients.",
+      "points": [
+        ["Helped build ", "canvas-based image inspection software", " from concept through release, using Konva for custom drawing objects."],
+        ["Worked with a machine learning team so ", "user-drawn objects", " could feed a platform that predicts objects in future image loads."],
+        ["Helped build an ", "iOS Progressive Web App", ", including researching and customizing a scheduling library, and enhanced an existing Angular desktop application."],
+        ["Contributed across the stack on a ", "large-scale logistics scheduling and tracking app", ", managing Angular upgrades and integrating AG Grid."],
+        ["Built and maintained a ", "Cordova mobile application", " with backend, UI, mobile and QA teammates, adding features and refactoring components."],
+        ["Improved ", "sprint planning and story grooming", ", modernized styling with Flexbox and implemented high-fidelity web wireframes."]
+      ],
+      "tags": ["React Native", "Angular", "AG Grid", "Konva", "Cordova", "PWA"]
+    },
+    {
+      "id": "job-ibm", "company": "IBM", "title": "Software Developer – Web/Mobile", "index": "Software Developer · 2012–2016",
+      "when": "Jul 2012 – Sep 2016", "where": "Remote",
+      "lede": "Built websites for a high-profile East Coast beverage client in a multi-vendor environment.",
+      "points": [
+        ["Developed ", "websites and pages", " for the client under tight deadlines."],
+        ["Worked with vendors and Java backend developers to ", "troubleshoot and resolve website issues", "."],
+        ["Contributed to the ", "redesign of a responsive web application", " using FTL, HTML, CSS/LESS, AngularJS, JSON/Ajax, Java and Adobe CQ."]
+      ],
+      "tags": ["AngularJS", "HTML", "CSS/LESS", "JSON/Ajax", "Java", "Adobe CQ", "FTL"]
+    },
+    {
+      "id": "job-freelance", "company": "Freelance", "title": "Software Developer – Web/Mobile", "index": "Freelance Developer · 2002–2019",
+      "when": "2002 – 2019", "where": "Self-employed",
+      "lede": "Built websites for local small businesses.",
+      "points": [
+        ["Designed and implemented ", "websites for local small businesses", " using custom HTML and customized WordPress and Wix templates."]
+      ],
+      "tags": ["HTML", "WordPress", "Wix"]
+    }
+  ]
+}

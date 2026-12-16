@@ -1,0 +1,179 @@
+{
+  "profile": {
+    "name": "Shannon DuBey",
+    "title": "React Native & Web Lead Portfolio",
+    "role": "versatile mobile and web developer",
+    "description": "Versatile mobile and web developer with 15+ years building apps for high-profile clients. I lead development teams and stay hands-on with React Native.",
+    "email": { "user": "techieshane", "domain": "yahoo.com" },
+    "github": "https://github.com/your-handle",
+    "showGithub": false,
+    "linkedin": "https://www.linkedin.com/in/shannon-dubey-88744447"
+  },
+  "nav": {
+    "menuLabel": "Menu",
+    "links": [
+      { "id": "about", "label": "About" },
+      { "id": "skills", "label": "Skills" },
+      { "id": "experience", "label": "Experience" },
+      { "id": "work", "label": "Work" },
+      { "id": "highlights", "label": "Highlights" },
+      { "id": "contact", "label": "Contact" }
+    ],
+    "resumeButton": "Resume PDF →",
+    "switchToLight": "Switch to light",
+    "switchToDark": "Switch to dark"
+  },
+  "hero": {
+    "tagline": ["", "15+ years", " building ", "mobile", " and ", "web", " apps for high-profile clients. I lead development teams and stay hands-on with ", "React Native", ". We use ", "AI tools", " to shorten dev cycles, and ", "a human always reviews", " what ships."],
+    "button": "Skip to the good stuff"
+  },
+  "about": {
+    "label": "About",
+    "headline": "About Me",
+    "paragraphs": [
+      "I'm an engineering manager and senior React Native developer with 15+ years of experience building mobile and web applications for high-profile clients. I've spent 6+ years leading development teams while building in React Native, and I mentor junior developers along the way. My background in project management, account management, and IT operations helps me turn client goals into solutions that ship.",
+      "At NTT Data I manage three developers and lead React Native development for a major West Coast energy client, owning architecture and delivery across multiple production apps. I stay hands-on with complex JavaScript, native bridges, and modules, and I use AI tools to move faster while keeping a human in the loop on everything that ships."
+    ],
+    "howIWork": {
+      "title": "How I work",
+      "items": [
+        { "title": "Agile", "sub": "Sprint planning, story grooming, 6–8 releases a year" },
+        { "title": "Automated", "sub": "GitHub Actions, Bitrise, Jenkins CI/CD" },
+        { "title": "Tested", "sub": "Jest, React Native Testing Library" },
+        { "title": "Fast", "sub": "List rendering, memoization, native optimizations" },
+        { "title": "Reviewed", "sub": "Code reviews, architecture standards, a human on every AI change" },
+        { "title": "Stable", "sub": "App store compliance, platform upgrades, tech debt under control" }
+      ]
+    },
+    "image": "avatar-old.png",
+    "imageStyle": "figure",
+    "imageAltPrefix": "Portrait of "
+  },
+  "skills": {
+    "label": "Skills",
+    "headline": "Tech I Work With",
+    "groups": [
+      { "title": "Languages", "tools": [
+        { "name": "JavaScript", "icon": "javascript" }, { "name": "JSX/TSX", "icon": "react" }, { "name": "HTML", "icon": "html5" },
+        { "name": "CSS", "icon": "css3" }, { "name": "JSON", "icon": "json" }, { "name": "TypeScript", "icon": "typescript" },
+        { "name": "GraphQL", "icon": "graphql" }, { "name": "XML", "icon": "xml" }
+      ] },
+      { "title": "Frameworks", "tools": [
+        { "name": "React", "icon": "react" }, { "name": "Angular", "icon": "angular" }, { "name": "AngularJS", "icon": "angularjs" },
+        { "name": "Node.js", "icon": "nodejs" }, { "name": "Redux/Redux Toolkit", "icon": "redux" }, { "name": "RxJS", "icon": "rxjs" },
+        { "name": "NgRx", "icon": "ngrx" }, { "name": "React Router", "icon": "reactrouter" }, { "name": "React Navigation", "icon": "reactnavigation" }
+      ] },
+      { "title": "Mobile", "note": "* In-depth knowledge as a bare React Native developer, not a native developer.", "tools": [
+        { "name": "React Native", "icon": "react-native" }, { "name": "Ionic", "icon": "ionic" }, { "name": "Cordova", "icon": "cordova" },
+        { "name": "Expo", "icon": "expo" }, { "name": "Xcode", "icon": "xcode" }, { "name": "Android Studio", "icon": "androidstudio" },
+        { "name": "Flutter", "icon": "flutter" }, { "name": "Swift/Objective-C*", "icon": "swift" }, { "name": "Kotlin*", "icon": "kotlin" }
+      ] },
+      { "title": "Cloud & Databases", "tools": [
+        { "name": "MySQL", "icon": "mysql" },
+        { "name": "AWS (S3)", "icon": "aws" },
+        { "name": "Firebase (Firestore, Realtime Database, Authentication)", "icon": "firebase" },
+        { "name": "SQL" }, { "name": "Bash/Shell", "icon": "bash" }, { "name": "MongoDB", "icon": "mongodb" }
+      ] },
+      { "title": "DevOps", "tools": [
+        { "name": "Git", "icon": "git" }, { "name": "Bitbucket", "icon": "bitbucket" }, { "name": "GitHub Actions", "icon": "github-actions" }, { "name": "Jenkins", "icon": "jenkins" },
+        { "name": "Bitrise", "icon": "bitrise" }, { "name": "Docker", "icon": "docker" }, { "name": "Webpack", "icon": "webpack" }
+      ] },
+      { "title": "AI Tools", "tools": [
+        { "name": "Claude", "icon": "claude" }, { "name": "Kiro", "icon": "kiro" }, { "name": "ChatGPT Codex", "icon": "codex" },
+        { "name": "GitHub Copilot", "icon": "githubcopilot" }, { "name": "Cursor", "icon": "cursor" }
+      ] },
+      { "title": "Testing", "tools": [
+        { "name": "Jest", "icon": "jest" }, { "name": "React Testing Library", "icon": "testing-library" },
+        { "name": "React Native Testing Library", "icon": "testing-library" }, { "name": "Jasmine", "icon": "jasmine" },
+        { "name": "Vitest", "icon": "vitest" }, { "name": "Karma", "icon": "karma" }
+      ] }
+    ]
+  },
+  "experience": {
+    "label": "Experience",
+    "headline": "Work History",
+    "rolesLabel": "Roles",
+    "showDetails": "Show details",
+    "hideDetails": "Hide details"
+  },
+  "projects": {
+    "show": false,
+    "label": "Projects",
+    "headline": "Featured Projects",
+    "viewLabel": "View project",
+    "items": [
+      { "date": "01 / YYYY · Product", "title": "Project One", "image": "project-1.svg", "href": "#",
+        "tagline": "One-line tagline for the project.",
+        "description": "Short description of the problem and what you built to solve it.",
+        "tags": ["Python", "FastAPI", "Next.js", "TypeScript"] },
+      { "date": "02 / YYYY · System", "title": "Project Two", "image": "project-2.svg", "href": "#",
+        "tagline": "One-line tagline for the project.",
+        "description": "Short description of the problem and what you built to solve it.",
+        "tags": ["React", "TypeScript"] }
+    ]
+  },
+  "background": {
+    "label": "Highlights",
+    "headline": "Why Hire Me?",
+    "education": {
+      "title": "Education",
+      "items": [
+        { "title": "B.A. in Web Development", "sub": "Baker College Center for Graduate Studies", "meta": "2010" },
+        { "title": "AAS in Computer Networking Technology (CISCO)", "sub": "Baker College", "meta": "2004" }
+      ]
+    },
+    "leadership": {
+      "title": "Leadership",
+      "items": [
+        { "title": "Team leadership", "sub": "Team of 3, grown from 1" },
+        { "title": "People management", "sub": "1:1s, performance reviews" },
+        { "title": "Mentoring", "sub": "Junior and mid-level developers" },
+        { "title": "Hiring & onboarding", "sub": "Staffing needs, new hires" },
+        { "title": "Architecture & roadmaps", "sub": "Multiple production apps" },
+        { "title": "Tech debt management", "sub": "Balanced against roadmap" },
+        { "title": "Client partnership", "sub": "Pitch won expanded engagement" },
+        { "title": "Agile delivery", "sub": "Sprint planning, story grooming" }
+      ]
+    },
+    "impact": {
+      "title": "Impact",
+      "items": [
+        { "value": "15+", "label": "years of experience" },
+        { "value": "6+", "label": "years leading teams" },
+        { "value": "6+", "label": "years of React Native" },
+        { "value": "94%", "label": "test coverage, up from 0" },
+        { "value": "25%", "label": "faster screen loads" },
+        { "value": "6–8", "label": "major releases a year" }
+      ]
+    },
+    "industries": {
+      "title": "Industries",
+      "tags": ["Energy", "Logistics", "Beverage", "Retail", "Entertainment", "Medical sciences"]
+    }
+  },
+  "contact": {
+    "label": "Contact",
+    "headline": "Get in Touch",
+    "blurb": "I'm open to full-time senior React Native or web lead roles. Send me an email and I'll get back to you within a day or two.",
+    "githubLabel": "GitHub",
+    "linkedinLabel": "LinkedIn",
+    "resumeLabel": "Resume"
+  },
+  "footer": {
+    "backToTop": "Back to top ↑"
+  },
+  "landing": {
+    "headline": "Welcome",
+    "titlePrefix": "Welcome — ",
+    "description": "One portfolio, built four ways: React, React Native Web, Angular and Svelte.",
+    "lede": "This portfolio is built five ways: plain HTML and four frameworks. Pick one to explore.",
+    "navLabel": "Framework versions",
+    "links": [
+      { "label": "HTML", "href": "html/" },
+      { "label": "React", "href": "react/" },
+      { "label": "React Native Web", "href": "react-native-web/" },
+      { "label": "Angular", "href": "angular/" },
+      { "label": "Svelte", "href": "svelte/" }
+    ]
+  }
+}

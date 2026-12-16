@@ -1,0 +1,11 @@
+/* Styles for the My Path page only (html/my-path.html). Safe to delete with that page. */
+.mypath{max-width:60rem}
+.mypath__back{display:inline-block;margin-bottom:1.5rem;color:var(--muted);font-weight:500;font-size:.95rem}
+.mypath__back:hover{color:var(--accent)}
+.mypath__title{font-size:clamp(2rem,5vw,3.25rem)}
+.mypath__body{color:var(--muted);font-size:1.075rem}
+.mypath__body strong{color:var(--heading)}
+.mypath__intro{font-weight:700;color:var(--heading)}
+.mypath__list{margin:0 0 1.25rem;padding-left:1.25rem}
+.mypath__list li{margin-bottom:.5rem}
+.mypath__actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:2rem}

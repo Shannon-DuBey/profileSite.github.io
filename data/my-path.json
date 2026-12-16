@@ -1,0 +1,29 @@
+{
+  "links": {
+    "about": "Read the longer story: My Path",
+    "footer": "My Path"
+  },
+  "page": {
+    "title": "My Path",
+    "description": "From psychology to IT services to engineering management: how Shannon DuBey got here and what each phase contributes.",
+    "label": "My Path",
+    "headline": "From Psychology to Production",
+    "back": "← Back to portfolio",
+    "backToPortfolio": "Back to portfolio",
+    "paragraphs": [
+      "I started college as a psychology major, left after a year, and fell back on a skill I'd had since childhood: fixing computers. That first help desk job in 1994 became an 18-year career in IT services.",
+      "I earned an AAS in Computer Networking Technology (Cisco) and worked up to network and server administrator. In that role I supported five remote locations running seven Novell servers, and an office of more than 200 end users, on a support team of two. Small team, wide scope. It taught me to prioritize, document, and fix problems before anyone noticed them.",
+      "Meanwhile I was building websites as a creative outlet. My first freelance client was in 1999, when pages were static HTML and CSS was barely a proposal. I finished a B.A. in Web Development in 2010 and moved into full-time software development in 2012.",
+      "Today I lead a team of three React Native developers at NTT Data. We're part of a larger delivery team that includes backend and API developers, AEM developers, and a QE team. Much of my job is coordinating across those disciplines, and I stay hands-on in the code."
+    ],
+    "listIntro": "Each phase gives me something I use now:",
+    "list": [
+      { "title": "Infrastructure.", "text": "I know what my code runs on, so I plan for deployment, security, and uptime early." },
+      { "title": "Small-team IT support.", "text": "I'm comfortable owning problems end to end and keeping a lot running with few people." },
+      { "title": "Psychology.", "text": "It shapes how I run one-on-ones, give feedback, and mentor developers." }
+    ],
+    "closing": "Away from the keyboard I paint, take photographs, geocache, snowboard, and solve puzzles. Good habits for debugging.",
+    "resumeLabel": "Resume PDF",
+    "contactLabel": "Get in touch"
+  }
+}

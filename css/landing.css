@@ -1,0 +1,7 @@
+/* Framework picker page (root index.html) */
+.landing{min-height:100vh;display:grid;place-items:center;text-align:center;padding:2rem 0}
+.landing h1{margin-bottom:.25em}
+.landing__lede{font-size:clamp(1.1rem,2.2vw,1.4rem);color:var(--muted);max-width:36ch;margin-inline:auto}
+.landing__links{display:flex;flex-wrap:wrap;justify-content:center;gap:1rem;margin-top:2rem}
+/* Disabled: solid grey (no opacity) so text stays >= 4.5:1 and the border >= 3:1 in both themes */
+.btn--disabled,.btn--disabled:hover{background:var(--surface-2);color:var(--muted);border-color:var(--subtle);cursor:not-allowed;transform:none;box-shadow:none;filter:none}
