@@ -1,14 +1,15 @@
-import { StyleSheet, Text as NativeText, useWindowDimensions, View } from 'react-native';
+import { StyleSheet, Text as NativeText, View } from 'react-native';
 import { about, myPath, myPathUrl } from '../../data/site.js';
 import useThemeColors from '../../theme/useThemeColors.js';
 import { layout, spacing, typography } from '../../theme/tokens.js';
+import useHydratedWindowWidth from '../../hooks/useHydratedWindowWidth.js';
 import SectionHeadline from '../atoms/SectionHeadline.js';
 import ProfileImage from '../atoms/ProfileImage.js';
 import Link from '../atoms/Link.js';
 import FactGrid from './FactGrid.js';
 
 export default function AboutBio({ headline, paragraphs, howIWork }) {
-  const { width } = useWindowDimensions();
+  const width = useHydratedWindowWidth();
   const colors = useThemeColors();
   const showPicture = width > layout.breakpoints.mobile;
 

@@ -2,10 +2,29 @@
 // A version counts as ready when its folder serves an HTML page (HTTP 200, text/html).
 // To hide a version that exists but isn't finished, add data-ready="false" to its button.
 document.addEventListener('DOMContentLoaded', async () => {
+  const themeButton = document.querySelector('.landing__theme');
+  let themeLabels = { switchToDark: 'Switch to dark', switchToLight: 'Switch to light' };
+  const updateThemeButton = () => {
+    const dark = document.documentElement.dataset.theme === 'dark';
+    const label = dark ? themeLabels.switchToLight : themeLabels.switchToDark;
+    themeButton.setAttribute('aria-label', label);
+    themeButton.title = label;
+  };
+  themeButton.addEventListener('click', () => {
+    if (document.documentElement.dataset.theme === 'dark') {
+      delete document.documentElement.dataset.theme;
+    } else {
+      document.documentElement.dataset.theme = 'dark';
+    }
+    updateThemeButton();
+  });
+
   // Text and links come from the shared /data/site.json
   try {
     const d = await (await fetch('data/site.json')).json();
     const t = d.landing;
+    themeLabels = d.nav;
+    updateThemeButton();
     document.title = t.title;
     document.querySelector('meta[name="description"]').setAttribute('content', t.description);
     document.querySelector('meta[property="og:title"]').setAttribute('content', t.title);

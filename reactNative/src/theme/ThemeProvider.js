@@ -7,10 +7,14 @@ const ThemeContext = createContext(null);
 export default function ThemeProvider({ children }) {
   const systemScheme = useColorScheme();
   const [themeOverride, setThemeOverride] = useState(null);
-  const scheme = themeOverride ?? (systemScheme === 'dark' ? 'dark' : 'light');
+  const [webReady, setWebReady] = useState(Platform.OS !== 'web');
+  const scheme = themeOverride ?? (
+    webReady && systemScheme === 'dark' ? 'dark' : 'light'
+  );
 
   useEffect(() => {
     if (Platform.OS !== 'web') return;
+    setWebReady(true);
 
     try {
       const savedTheme = window.localStorage.getItem('theme');

@@ -1,13 +1,14 @@
-import { StyleSheet, useWindowDimensions, View } from 'react-native';
+import { StyleSheet, View } from 'react-native';
 import { experience } from '../../data/site.js';
 import { layout, spacing } from '../../theme/tokens.js';
+import useHydratedWindowWidth from '../../hooks/useHydratedWindowWidth.js';
 import SectionHeader from '../molecules/SectionHeader.js';
 import JobIndex from '../molecules/JobIndex.js';
 import WorkHistoryCard from '../organisms/WorkHistoryCard.js';
 import SectionFrame from '../layout/SectionFrame.js';
 
 export default function Experience() {
-  const { width } = useWindowDimensions();
+  const width = useHydratedWindowWidth();
   const wide = width > layout.breakpoints.tablet;
 
   return (

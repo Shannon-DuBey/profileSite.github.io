@@ -24,10 +24,9 @@ npm run preview
 The preview server opens the app at `http://localhost:8082/react-native-web/`,
 matching its deployed GitHub Pages path.
 
-The GitHub Pages URL is reserved as `/react-native-web/`. Expo's base URL is
-configured for that path. The current Pages workflow does not yet publish this
-app, so the landing-page version link remains disabled until the workflow is
-updated.
+The GitHub Pages URL is `/react-native-web/`, and Expo's base URL is configured
+for it. The Pages workflow builds the Expo export into this path; the landing
+page enables its version link when that path is published.
 
 ## Conversion plan
 
@@ -53,7 +52,7 @@ updated.
    uses an `SD` mark with the site's navy and mint colors; verify it after
    deployment across the landing page and all versions. All versions use
    `images/favicon.svg`; Expo's static HTML points to that shared file.
-6. **Publish (not started):** export the app into the site artifact at
+6. **Publish (in progress):** export the app into the site artifact at
    `_site/react-native-web/`, update the GitHub Pages workflow, and verify that
    the landing-page link detects the deployed version.
 
@@ -62,9 +61,8 @@ updated.
 - Add a collapsible mobile navigation menu and the planned scroll effects.
 - Compare the HTML, React, and React Native Web versions on desktop and mobile,
    checking content, assets, links, theme behavior, and accessibility.
-- Add the Expo static export to the GitHub Pages workflow under
-   `_site/react-native-web/`; deploy and verify the landing-page link and
-   favicon on the published site.
+- Run the Pages deployment and verify the landing-page link, app routes, and
+   shared favicon on the published site.
 
 ## Setup notes
 

@@ -18,7 +18,7 @@ cd reactNative
 npm install
 npm run web
 ```
-See [reactNative/README.md](./reactNative/README.md) for remaining conversion work and static-export commands. The landing-page link targets `/react-native-web/` and remains disabled until the Pages workflow publishes the build.
+See [reactNative/README.md](./reactNative/README.md) for remaining conversion work and static-export commands. The landing page detects the `/react-native-web/` build and enables its link after Pages publishes it.
 ## Run only the HTML version
 The HTML version needs no build, but it must be served over HTTP (opening the file directly fails, because the browser blocks loading `data/site.json`).
 ```sh
@@ -27,7 +27,7 @@ python3 -m http.server
 Then open http://localhost:8000. The landing page and **HTML** button work here. The **React** button does not, because a plain Python server can't build React. Use the Vite server above for that.
 
 ## Deploy to GitHub Pages
-The `main` branch deploys automatically with GitHub Actions. The workflow currently builds the React version and publishes it alongside the root landing page, shared assets, and HTML version. The React Native Web app is not yet included in the Pages build. It publishes the site at the domain root; Vite's `/react/` asset base is intentional.
+The `main` branch deploys automatically with GitHub Actions. The workflow builds the React and React Native Web versions, publishing them alongside the root landing page, shared assets, and HTML version. React Native Web is published at `/react-native-web/`; Vite's `/react/` asset base is intentional. The landing page enables a version link when its path serves HTML.
 
 To move `shannondubey.com` here, first remove that custom domain from the current `sdubeyAuthor` Pages settings. Then, in this repository's **Settings → Pages**, set the custom domain to `shannondubey.com`. With an Actions workflow, configure the domain in Pages settings; a `CNAME` file is not required. Keep the existing DNS records if they already point to GitHub Pages, and enable **Enforce HTTPS** after GitHub provisions the certificate. Do not change the separate `1107Designs.com` configuration. The domain is not configured in this repository until that handoff is made.
 

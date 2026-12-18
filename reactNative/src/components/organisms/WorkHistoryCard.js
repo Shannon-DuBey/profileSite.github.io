@@ -1,8 +1,9 @@
 import { useState } from 'react';
-import { StyleSheet, Text as NativeText, useWindowDimensions, View } from 'react-native';
+import { StyleSheet, Text as NativeText, View } from 'react-native';
 import { experience } from '../../data/site.js';
 import useThemeColors from '../../theme/useThemeColors.js';
 import { layout, spacing, typography } from '../../theme/tokens.js';
+import useHydratedWindowWidth from '../../hooks/useHydratedWindowWidth.js';
 import BulletList from '../molecules/BulletList.js';
 import JobMeta from '../molecules/JobMeta.js';
 import TechChips from '../molecules/TechChips.js';
@@ -11,7 +12,7 @@ import AccordionToggle from '../molecules/AccordionToggle.js';
 import SurfaceCard from './SurfaceCard.js';
 
 export default function WorkHistoryCard({ job }) {
-  const { width } = useWindowDimensions();
+  const width = useHydratedWindowWidth();
   const colors = useThemeColors();
   const collapsible = width <= layout.breakpoints.tablet;
   const [open, setOpen] = useState(false);

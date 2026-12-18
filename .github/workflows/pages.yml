@@ -24,7 +24,9 @@ jobs:
         with:
           node-version: 22
           cache: npm
-          cache-dependency-path: react/package-lock.json
+          cache-dependency-path: |
+            react/package-lock.json
+            reactNative/package-lock.json
 
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
@@ -35,12 +37,19 @@ jobs:
           npm ci
           npm run build
 
+      - name: Build React Native Web site
+        working-directory: reactNative
+        run: |
+          npm ci
+          npm run build
+
       - name: Assemble site
         run: |
-          mkdir -p _site/react
+          mkdir -p _site/react _site/react-native-web
           cp index.html _site/
           cp -R css data files html images js _site/
           cp -R react/dist/. _site/react/
+          cp -R reactNative/dist/. _site/react-native-web/
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v4
