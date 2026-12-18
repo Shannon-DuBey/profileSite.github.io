@@ -163,9 +163,9 @@
     "backToTop": "Back to top ↑"
   },
   "landing": {
-    "headline": "Welcome",
-    "titlePrefix": "Welcome — ",
-    "description": "One portfolio, built four ways: React, React Native Web, Angular and Svelte.",
+    "headline": "Choose how to view this site",
+    "title": "Shannon DuBey | Versatile Mobile and Web Developer",
+    "description": "Versatile mobile and web developer with 15+ years building apps for high-profile clients. I lead development teams and stay hands-on with React Native.",
     "lede": "This portfolio is built five ways: plain HTML and four frameworks. Pick one to explore.",
     "navLabel": "Framework versions",
     "links": [

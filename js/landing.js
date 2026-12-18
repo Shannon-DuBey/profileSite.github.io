@@ -6,10 +6,23 @@ document.addEventListener('DOMContentLoaded', async () => {
   try {
     const d = await (await fetch('data/site.json')).json();
     const t = d.landing;
-    document.title = t.titlePrefix + d.profile.name;
+    document.title = t.title;
     document.querySelector('meta[name="description"]').setAttribute('content', t.description);
-    document.querySelector('.landing h1').textContent = t.headline;
+    document.querySelector('meta[property="og:title"]').setAttribute('content', t.title);
+    document.querySelector('meta[property="og:description"]').setAttribute('content', t.description);
+    document.querySelector('meta[name="twitter:title"]').setAttribute('content', t.title);
+    document.querySelector('meta[name="twitter:description"]').setAttribute('content', t.description);
+    document.querySelector('.landing h1').textContent = d.profile.name;
+    document.querySelector('.landing__role').textContent = d.profile.role;
+    const tagline = document.querySelector('.landing__tagline');
+    tagline.replaceChildren(...d.hero.tagline.map((part, index) => {
+      if (index % 2 === 0) return document.createTextNode(part);
+      const strong = document.createElement('strong');
+      strong.textContent = part;
+      return strong;
+    }));
     document.querySelector('.landing__lede').textContent = t.lede;
+    document.querySelector('.landing__choices h2').textContent = t.headline;
     const nav = document.querySelector('.landing__links');
     nav.setAttribute('aria-label', t.navLabel);
     t.links.forEach(l => {
@@ -18,7 +31,7 @@ document.addEventListener('DOMContentLoaded', async () => {
       nav.append(a);
     });
   } catch (e) {
-    document.querySelector('.landing__lede').textContent = 'Could not load site content. Serve this folder over HTTP (e.g. python3 -m http.server).';
+    document.querySelector('.landing__links').textContent = 'Could not load site content. Serve this folder over HTTP (e.g. python3 -m http.server).';
     return;
   }
   const disable = (btn, reason) => {
