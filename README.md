@@ -1,6 +1,6 @@
 # Shannon E. DuBey — Portfolio
 
-Personal developer portfolio in two versions: plain HTML/CSS/JS and React (Vite). All page text lives in `data/site.json`, which both versions read.
+Personal developer portfolio in plain HTML/CSS/JS, React (Vite), and React Native Web. All versions use `data/site.json` as their shared content source.
 ## Run the landing page with both versions
 The landing page links to the HTML and React versions. React needs the Vite server, so use that one server for everything:
 ```sh
@@ -10,6 +10,15 @@ npm run dev
 ```
 Then open the URL Vite prints (usually http://localhost:5173/). If port 5173 is busy, Vite picks the next free port and prints it. The landing page opens at `/`. Click **HTML** to open `/html/` or **React** to open `/react/`.
 Buttons for versions that aren't built yet are greyed out.
+
+## Run the React Native Web version
+The Expo app is in `reactNative/` and shares the portfolio content and assets. Use Node.js 22.13.x, matching the GitHub Actions runtime:
+```sh
+cd reactNative
+npm install
+npm run web
+```
+See [reactNative/README.md](./reactNative/README.md) for remaining conversion work and static-export commands. The landing-page link targets `/react-native-web/` and remains disabled until the Pages workflow publishes the build.
 ## Run only the HTML version
 The HTML version needs no build, but it must be served over HTTP (opening the file directly fails, because the browser blocks loading `data/site.json`).
 ```sh
@@ -18,7 +27,7 @@ python3 -m http.server
 Then open http://localhost:8000. The landing page and **HTML** button work here. The **React** button does not, because a plain Python server can't build React. Use the Vite server above for that.
 
 ## Deploy to GitHub Pages
-The `main` branch deploys automatically with GitHub Actions. The workflow builds the React version and publishes it alongside the root landing page, shared assets, and HTML version. It publishes the site at the domain root; Vite's `/react/` asset base is intentional.
+The `main` branch deploys automatically with GitHub Actions. The workflow currently builds the React version and publishes it alongside the root landing page, shared assets, and HTML version. The React Native Web app is not yet included in the Pages build. It publishes the site at the domain root; Vite's `/react/` asset base is intentional.
 
 To move `shannondubey.com` here, first remove that custom domain from the current `sdubeyAuthor` Pages settings. Then, in this repository's **Settings → Pages**, set the custom domain to `shannondubey.com`. With an Actions workflow, configure the domain in Pages settings; a `CNAME` file is not required. Keep the existing DNS records if they already point to GitHub Pages, and enable **Enforce HTTPS** after GitHub provisions the certificate. Do not change the separate `1107Designs.com` configuration. The domain is not configured in this repository until that handoff is made.
 
@@ -53,6 +62,7 @@ js/my-path.js       Builds the My Path page from data/my-path.json
 html/index.html     Original plain HTML/CSS/JS version
 html/my-path.html   My Path page, shared by every version
 react/              React (Vite) version. Run: cd react && npm install && npm run dev
+reactNative/        Expo + React Native Web setup; conversion plan in reactNative/README.md
 images/             Site images, including avatar-old.png (About picture) and the avatar.svg placeholder
 images/skills/      Skill logos
 files/             Résumé PDF (linked from the site) and Word version
