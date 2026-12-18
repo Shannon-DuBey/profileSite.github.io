@@ -24,9 +24,9 @@ npm run preview
 The preview server opens the app at `http://localhost:8082/react-native-web/`,
 matching its deployed GitHub Pages path.
 
-The GitHub Pages URL is `/react-native-web/`, and Expo's base URL is configured
-for it. The Pages workflow builds the Expo export into this path; the landing
-page enables its version link when that path is published.
+The live GitHub Pages URL is `https://shannondubey.com/react-native-web/`.
+Expo's base URL is configured for this path, and the landing page links to the
+published version.
 
 ## Conversion plan
 
@@ -48,21 +48,19 @@ page enables its version link when that path is published.
    collapsible mobile menu and scroll effects.
 5. **Assets and parity (in progress):** shared images, resume, and My Path page
    are wired in. Verify that all versions show the same sections, content, and
-   working interactions at mobile and desktop widths. The global favicon now
-   uses an `SD` mark with the site's navy and mint colors; verify it after
-   deployment across the landing page and all versions. All versions use
-   `images/favicon.svg`; Expo's static HTML points to that shared file.
-6. **Publish (in progress):** export the app into the site artifact at
-   `_site/react-native-web/`, update the GitHub Pages workflow, and verify that
-   the landing-page link detects the deployed version.
+   working interactions at mobile and desktop widths. The global favicon uses
+   an `SD` mark with the site's navy and mint colors and has been verified on
+   the published landing page and app. All versions use `images/favicon.svg`;
+   Expo's static HTML points to that shared file.
+6. **Publish (complete):** the GitHub Pages workflow exports the app into
+   `_site/react-native-web/`. The live route, landing-page link, and shared
+   favicon have been verified.
 
 ## Remaining work
 
 - Add a collapsible mobile navigation menu and the planned scroll effects.
 - Compare the HTML, React, and React Native Web versions on desktop and mobile,
    checking content, assets, links, theme behavior, and accessibility.
-- Run the Pages deployment and verify the landing-page link, app routes, and
-   shared favicon on the published site.
 
 ## Setup notes
 
