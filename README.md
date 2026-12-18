@@ -16,6 +16,14 @@ The HTML version needs no build, but it must be served over HTTP (opening the fi
 python3 -m http.server
 ```
 Then open http://localhost:8000. The landing page and **HTML** button work here. The **React** button does not, because a plain Python server can't build React. Use the Vite server above for that.
+
+## Deploy to GitHub Pages
+The `main` branch deploys automatically with GitHub Actions. The workflow builds the React version and publishes it alongside the root landing page, shared assets, and HTML version. It publishes the site at the domain root; Vite's `/react/` asset base is intentional.
+
+To move `shannondubey.com` here, first remove that custom domain from the current `sdubeyAuthor` Pages settings. Then, in this repository's **Settings → Pages**, set the custom domain to `shannondubey.com`. With an Actions workflow, configure the domain in Pages settings; a `CNAME` file is not required. Keep the existing DNS records if they already point to GitHub Pages, and enable **Enforce HTTPS** after GitHub provisions the certificate. Do not change the separate `1107Designs.com` configuration. The domain is not configured in this repository until that handoff is made.
+
+The workflow configures Pages to deploy from GitHub Actions. Its first run publishes the site; later pushes to `main` update it automatically.
+
 ## Edit content
 Change text, projects and links in `data/site.json`. The email is stored as two parts, `"email": { "user": "you", "domain": "example.com" }`, so the full address never appears in the files (this helps against email-harvesting bots). Both versions pick it up on reload. Put images in `images/` and the résumé at `files/SDuBey26.pdf` (the Resume buttons open it in a new tab).
 
